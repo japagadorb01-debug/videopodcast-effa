@@ -49,14 +49,17 @@ ul{padding-left:20px;margin:6px 0}li{margin-bottom:6px}
 .mut{color:var(--mut);font-size:14px}
 #qr{display:flex;justify-content:center;padding:8px;background:#fff;border-radius:8px;width:max-content;margin:8px auto}
 .side section{text-align:left}
-  .dir h3{margin:16px 0 8px;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}
-.dir h3:first-of-type{margin-top:0}
-.dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
-.dcard{background:var(--soft);border:1px solid var(--bd);border-radius:10px;padding:12px;display:flex;flex-direction:column;align-items:center;gap:10px}
-.dcard b{font-size:16px}
+ .live-box{max-width:1100px;margin:0 auto 28px;padding:0 14px}
+.live-box details{background:transparent;border:1px dashed var(--bd)}
+.live-box summary{font-weight:600;font-size:14px;color:var(--mut)}
+.live-box h3{margin:14px 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}
+.live-box h3:first-of-type{margin-top:4px}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.dcard{background:var(--soft);border:1px solid var(--bd);border-radius:10px;padding:10px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.dcard b{font-size:14px}
 .dqr{background:#fff;padding:6px;border-radius:6px;line-height:0}
-a.live{display:block;width:100%;text-align:center;background:var(--ac);color:#fff;text-decoration:none;font-weight:700;padding:9px 8px;border-radius:8px;font-size:14px}
-a.live:hover{opacity:.9}
+a.live{display:block;width:100%;text-align:center;border:1px solid var(--ac);color:var(--ac);text-decoration:none;font-weight:600;padding:7px 8px;border-radius:8px;font-size:13px}
+a.live:hover{background:var(--ac);color:#fff}
 </style>
 </head>
 <body>
@@ -71,29 +74,7 @@ a.live:hover{opacity:.9}
 <h2>🍳 El Reto: Emisión en Directo</h2>
 <p>Bienvenidos a <b>«Las cocinas del Aula EFFA»</b>. Hoy convertiremos nuestra mesa de debate en un plató de televisión real. Un presentador entrevistará en riguroso directo a un Chef experto, preguntándole sobre las propiedades de su plato estrella: <b>el videopodcast educativo</b>. Selecciona tu rol en la brigada de cocina, abre tus recetas (documentación técnica) y sincroniza tu trabajo en OBS Studio para que el plato salga exquisito.</p>
 </section>
-<section class="dir">
-<h2>📡 Emisiones en directo</h2>
-<p class="mut">Pulsa «Ver directo» o escanea el QR para ver lo que están emitiendo tus compañeros en YouTube.</p>
 
-<h3>Turno 1</h3>
-<div class="dgrid">
-<div class="dcard"><b>Grupo 1A</b><div class="dqr"></div><a class="live" href="https://youtube.com/live/c6A0N9iwB2k" target="_blank" rel="noopener">Ver directo</a></div>
-<div class="dcard"><b>Grupo 1B</b><div class="dqr"></div><a class="live" href="https://youtube.com/live/XsKxd_2Rq90" target="_blank" rel="noopener">Ver directo</a></div>
-</div>
-
-<h3>Turno 2</h3>
-<div class="dgrid">
-<div class="dcard"><b>Grupo 2A</b><div class="dqr"></div><a class="live" href="https://youtube.com/live/7Tp7dqN_bxA" target="_blank" rel="noopener">Ver directo</a></div>
-<div class="dcard"><b>Grupo 2B</b><div class="dqr"></div><a class="live" href="https://youtube.com/live/PcWP2xXo4e4" target="_blank" rel="noopener">Ver directo</a></div>
-</div>
-
-<h3>Turno 3</h3>
-<div class="dgrid">
-<div class="dcard"><b>Grupo 3A</b><div class="dqr"></div><a class="live" href="https://youtube.com/live/T5WbL4-La7Y" target="_blank" rel="noopener">Ver directo</a></div>
-<div class="dcard"><b>Grupo 3B</b><div class="dqr"></div><a class="live" href="https://youtube.com/live/rrfeoyBIQbA" target="_blank" rel="noopener">Ver directo</a></div>
-</div>
-</section>
-  
 <section>
 <h2>📜 Las Recetas del Plato (Guiones y Escaletas)</h2>
 <p class="mut">Selecciona el material de apoyo técnico según el nivel de inspiración e improvisación de tu grupo:</p>
@@ -190,6 +171,32 @@ a.live:hover{opacity:.9}
 </section>
 </aside>
 </main>
+  <div class="live-box">
+<details>
+<summary>📡 ¿Te gustaría ver las emisiones en directo?</summary>
+<div>
+<p class="mut">Pulsa «Ver directo» o escanea el QR para ver lo que emiten tus compañeros en YouTube.</p>
+
+<h3>Turno 1</h3>
+<div class="dgrid">
+<div class="dcard"><b>Grupo 1A</b><div class="dqr"></div><a class="live" href="https://youtube.com/live/c6A0N9iwB2k" target="_blank" rel="noopener">Ver directo</a></div>
+<div class="dcard"><b>Grupo 1B</b><div class="dqr"></div><a class="live" href="https://youtube.com/live/XsKxd_2Rq90" target="_blank" rel="noopener">Ver directo</a></div>
+</div>
+
+<h3>Turno 2</h3>
+<div class="dgrid">
+<div class="dcard"><b>Grupo 2A</b><div class="dqr"></div><a class="live" href="https://youtube.com/live/7Tp7dqN_bxA" target="_blank" rel="noopener">Ver directo</a></div>
+<div class="dcard"><b>Grupo 2B</b><div class="dqr"></div><a class="live" href="https://youtube.com/live/PcWP2xXo4e4" target="_blank" rel="noopener">Ver directo</a></div>
+</div>
+
+<h3>Turno 3</h3>
+<div class="dgrid">
+<div class="dcard"><b>Grupo 3A</b><div class="dqr"></div><a class="live" href="https://youtube.com/live/T5WbL4-La7Y" target="_blank" rel="noopener">Ver directo</a></div>
+<div class="dcard"><b>Grupo 3B</b><div class="dqr"></div><a class="live" href="https://youtube.com/live/rrfeoyBIQbA" target="_blank" rel="noopener">Ver directo</a></div>
+</div>
+</div>
+</details>
+</div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
 (function(){
@@ -202,7 +209,7 @@ if(iv){stop();return}
 this.textContent='⏸ Pausa';
 iv=setInterval(function(){if(s>0){s--;f()}else{stop()}},1000)};
 function ab(){var h=location.hash.slice(1),d=h&&document.getElementById(h);if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView({behavior:'smooth',block:'start'})}}
-window.addEventListener('hashchange',ab);ab();
+window.addEventListener('hashchange',ab);
 try{new QRCode(document.getElementById('qr'),{text:location.href.split('#')[0],width:150,height:150})}catch(e){document.getElementById('qr').textContent='QR no disponible'}
 })();
 </script>
